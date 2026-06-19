@@ -1,0 +1,6 @@
+/* globals.css - importa Tailwind e estilos base do projeto */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add project global styles below */
